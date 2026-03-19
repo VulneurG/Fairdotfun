@@ -1,0 +1,28 @@
+# Rust / Anchor build artifacts
+target/
+.anchor/
+test-ledger/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Keys (never commit wallets)
+*.json
+!package.json
+!tsconfig.json
+!Anchor.toml
+!frontend/package.json
+!frontend/tsconfig.json
+
+# Env
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
