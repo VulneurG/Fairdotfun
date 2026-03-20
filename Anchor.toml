@@ -5,6 +5,8 @@ solana_version = "1.18.26"
 [features]
 seeds = false
 skip-lint = false
+# Enable compile-time IDL generation (Anchor 0.30 requirement)
+idl-build = true
 
 [programs.localnet]
 fair_launch = "FairLnch1111111111111111111111111111111111111"
