@@ -38,7 +38,7 @@ pub struct AirdropBatch<'info> {
     pub token_program: Program<'info, Token>,
 }
 
-pub fn handler<'info>(ctx: Context<'_, '_, '_, 'info, AirdropBatch<'info>>) -> Result<()> {
+pub fn handler<'info>(ctx: Context<'_, '_, 'info, 'info, AirdropBatch<'info>>) -> Result<()> {
     require!(
         ctx.accounts.project.status == ProjectStatus::Succeeded,
         FairLaunchError::NotSucceeded

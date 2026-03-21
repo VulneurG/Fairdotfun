@@ -149,6 +149,7 @@ export async function finalizeLaunch(
       mint: mintPubkey,
       projectTokenAccount,
       lpTokenAccount,
+      creator: project.creator,
       caller,
       tokenProgram: TOKEN_PROGRAM_ID,
       associatedTokenProgram: ASSOCIATED_TOKEN_PROGRAM_ID,

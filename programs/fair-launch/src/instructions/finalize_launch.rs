@@ -47,9 +47,14 @@ pub struct FinalizeAndList<'info> {
         init_if_needed,
         payer = caller,
         associated_token::mint = mint,
-        associated_token::authority = project.creator,
+        associated_token::authority = creator,
     )]
     pub lp_token_account: Account<'info, TokenAccount>,
+
+    /// Creator's wallet – receives the LP token allocation.
+    /// CHECK: address is validated against the project.creator field.
+    #[account(address = project.creator)]
+    pub creator: UncheckedAccount<'info>,
 
     /// Anyone can trigger finalization once conditions are met.
     #[account(mut)]

@@ -6,8 +6,8 @@ pub mod state;
 
 use instructions::*;
 
-// Replace this with the output of `anchor keys list` after the first build.
-declare_id!("FairLnch1111111111111111111111111111111111111");
+// Placeholder – replace with `anchor keys list` output after the first build.
+declare_id!("Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS");
 
 #[program]
 pub mod fair_launch {
@@ -80,7 +80,7 @@ pub mod fair_launch {
     /// contribution.  Pass investor `(participation PDA, ATA)` pairs via
     /// `remaining_accounts`.  Call multiple times if investor count is large.
     pub fn airdrop_batch<'info>(
-        ctx: Context<'_, '_, '_, 'info, AirdropBatch<'info>>,
+        ctx: Context<'_, '_, 'info, 'info, AirdropBatch<'info>>,
     ) -> Result<()> {
         airdrop_batch::handler(ctx)
     }
